@@ -1,0 +1,44 @@
+:root{--bg:#feeee3;--navy:#2c2f83;--orange:#d27329;--dark:#2a2a2a;--light:#abade3}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--navy);font-family:Helvetica,Arial,sans-serif;line-height:1.7}
+a{color:inherit}
+header{text-align:center;padding:60px 5% 24px}
+.logo{display:inline-block;font-size:clamp(1.8rem,5vw,3rem);font-weight:700;letter-spacing:.12em;color:var(--navy);text-decoration:none}
+.logo span{color:var(--orange)}
+nav{margin-top:20px;display:flex;justify-content:center;gap:4px}
+nav a{padding:4px 10px;color:var(--navy);text-decoration:none;font-weight:700;font-size:.9rem}
+nav a.active,nav a:hover{background:var(--dark);color:#fff}
+.banner{background:var(--navy);color:#fff;padding:36px 5%;margin-top:24px}
+.banner div{max-width:900px;margin:auto}
+.banner h1{margin:0;font-size:clamp(1.8rem,4vw,2.4rem);line-height:1.2}
+.moment{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;padding:100px 5%;max-width:1100px;margin:auto}
+.moment h2{color:var(--orange);font-size:clamp(2rem,4vw,2.6rem);margin:0 0 16px;text-transform:uppercase}
+.moment p{margin:0 0 24px;font-size:.95rem;max-width:380px}
+.blob{width:100%;max-width:460px;aspect-ratio:1/1;margin:auto;object-fit:cover;object-position:center 60%;border-radius:60% 40% 55% 45% / 45% 50% 50% 55%}
+.gutschein{display:grid;grid-template-columns:1fr 1fr;align-items:center}
+.gutschein img{width:100%;height:100%;min-height:360px;object-fit:cover;display:block}
+.gutschein .text{padding:48px 8%;max-width:560px}
+.gutschein h2{color:var(--orange);font-size:clamp(2rem,4vw,2.6rem);margin:0 0 12px;text-transform:uppercase}
+.gutschein p{font-size:.95rem;margin:0 0 16px}
+form{max-width:500px;margin:0 auto;padding:60px 5% 100px}
+form h3{text-align:center;font-size:1.6rem;margin:0 0 24px}
+form h3 span{color:var(--orange)}
+label{display:block;margin-bottom:14px;font-size:.85rem}
+input[type=text],textarea{width:100%;padding:10px;border:0;border-bottom:2px solid var(--orange);background:rgba(44,47,131,.08);font:inherit;color:var(--navy);margin-top:4px}
+label.check{display:flex;gap:10px;align-items:flex-start}
+.small{font-size:.75rem}
+button{width:100%;background:var(--dark);color:#fff;border:0;padding:14px;font:inherit;font-size:.9rem;cursor:pointer}
+button:hover{background:var(--orange)}
+.who{background:var(--navy);color:#fff;padding:80px 5%}
+.who .wrap{display:grid;grid-template-columns:1fr 1.2fr;gap:48px;align-items:center;max-width:1000px;margin:auto}
+.who h4{font-size:clamp(1.8rem,4vw,2.4rem);margin:0;line-height:1.3}
+.who p{font-size:.9rem;margin:0 0 16px}
+.who hr{width:60px;margin:16px 0;border:0;border-top:1px solid #fff}
+footer{text-align:center;padding:16px 5%;font-size:.75rem;color:var(--orange)}
+.legal{max-width:800px;margin:auto;padding:40px 5% 80px}
+.legal h1{color:var(--orange)}
+.legal h3{margin-top:2em}
+.legal p{overflow-wrap:anywhere;font-size:.95rem}
+@media(max-width:800px){.moment,.gutschein,.who .wrap{grid-template-columns:1fr}.moment{padding:60px 5%}}
+#status{text-align:center;font-weight:700;margin:16px 0 0}
+button:disabled{opacity:.6;cursor:wait}
