@@ -1,12 +1,29 @@
 # dasistjainteressant.de
 
-Static HTML/CSS site. No build step.
+Static HTML/CSS site, hosted on GitHub Pages. No build step.
 
-## Setup
-1. Create a free form at https://formspree.io (notification email: frage@dasistjainteressant.de).
-2. In `index.html`, replace `YOUR_FORM_ID` in the form `action` with your Formspree form ID.
+## Publish on GitHub Pages
+1. Create a repo on github.com (public works for free Pages).
+2. Push this repo:
+   ```
+   git remote add origin https://github.com/<you>/<repo>.git
+   git push -u origin main
+   ```
+3. In the repo: Settings -> Pages -> Source: "Deploy from a branch", branch `main`, folder `/ (root)` -> Save.
+4. The site will be live at `https://<you>.github.io/<repo>/` within a minute.
 
-## Deploy (Vercel)
-1. Push this repo to GitHub.
-2. vercel.com -> Add New Project -> import the repo. Framework preset: "Other". Leave build/output settings empty.
-3. Project -> Settings -> Domains -> add `dasistjainteressant.de` and `www.dasistjainteressant.de`, then set the DNS records Vercel shows at your domain registrar.
+## Connect the custom domain
+The `CNAME` file in this repo is already set to `dasistjainteressant.de`. In Settings -> Pages, enter that domain and save. Then at your domain registrar, set:
+
+- `A` records for `@` pointing to GitHub's IPs:
+  - 185.199.108.153
+  - 185.199.109.153
+  - 185.199.110.153
+  - 185.199.111.153
+- (optional) `AAAA` records for `@`: 2606:50c0:8000::153, 2606:50c0:8001::153, 2606:50c0:8002::153, 2606:50c0:8003::153
+- `CNAME` record for `www` pointing to `<you>.github.io`
+
+After DNS propagates (minutes to hours), tick "Enforce HTTPS" in Settings -> Pages.
+
+## Contact form
+Submissions go through Formspree (form myewobza) and are emailed to the address configured there.
